@@ -1,5 +1,3 @@
-### CREATING A NEW VOITHOS COMMAND
-
 #### What Are Commands?
 Commands are the backbone of Voithos' functionality. When a user asks Voithos to do something, that input is parsed for command keywords. If a command is recognized, the user input is passed to that command. The command determines and returns the appropriate response, which Voithos then gives to the user. 
 Voithos was designed to be a platform that would allow developers to easily expand its capabilities by adding new commands. As such, the process of adding a new command is very simple.
