@@ -1,0 +1,11 @@
+### Downloading Voithos
+Run `git clone https://github.com/aazuspan/Voithos.git` to download all files to a local drive.
+
+### Installing dependencies
+In order to run a Voithos dev server, you must have access to the same libraries in the same versions that Voithos runs on. To simplify managing these dependencies, this project uses pipenv. 
+
+- `pip install pipenv`
+- cd into the Voithos root directory where Pipfile.lock is located
+- `pipenv install`
+  - This installs the correct version of all dependencies for Voithos
+  - It is recommended that you do this inside of a virtual environment to simplify dependencies and ensure incompatible libraries aren't installed.
