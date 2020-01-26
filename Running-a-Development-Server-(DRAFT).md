@@ -7,4 +7,5 @@ In order to test changes to Voithos, you must run a development server.
 
 ### Access the Django server
 - The default address for a Django server is `127.0.0.1:8000`
+  - You can change the address when the server is launched using `python manage.py runserver 127.0.0.1:8080`
 - Navigate to that address in a browser and you should see a working Voithos development server
