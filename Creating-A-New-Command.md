@@ -1,22 +1,25 @@
 #### What Are Commands?
-Commands are the backbone of Voithos' functionality. When a user asks Voithos to do something, that input is parsed for command keywords. If a command is recognized, the user input is passed to that command. The command determines and returns the appropriate response, which Voithos then gives to the user. 
+Commands are the backbone of Voithos' functionality. When a user asks Voithos to do something, that input is parsed by a Natural Language Processing (NLP) engine to determine what command should respond. That command determines and returns the appropriate response, which Voithos then gives to the user. 
 Voithos was designed to be a platform that would allow developers to easily expand its capabilities by adding new commands. As such, the process of adding a new command is very simple.
 
 #### How Do Commands Work?
-All commands must have three components:
+All commands must have four components:
 
+- A unique name that is not used by any other command
+- A list of example usages (or utterances)
 - A description of what the command does so the user knows when to use it
-- A list of keywords that will trigger the command
 - A method that returns a response based on user input
+
+Each command needs a unique name that allows the NLP engine to identify it and call it, as well as to show the user a list of commands.
+
+The list of utterances is used to train the NLP engine to recognize when a user wants a particular command.
 
 The description of a command tells the user what the command will do. If the user asks Voithos for a list of commands, or if the user looks in the Voithos documentation, they will see a list of commands and their descriptions.
 
-The list of keywords is used to determine if a given command is what the user is asking for. For example, if a user asks Voithos to `search for rabbit food`, Voithos will look for matching keywords in its commands. If there is a command that recognizes the keyword `search for`, Voithos will use that command to respond. 
-
-If a user input is recognized by a command and passed to that command, the command will need to respond to the user input. Each command will have a different method of responding, but every command must return a response. For example, if the Search command got a user input of `search for rabbit food`, it will return an HTML link to a Google search for `rabbit food`.
+Lastly, the respond method allows the command to give Voithos a response to a user input. For example, if the Search command got a user input of `search for rabbit food`, it will return an HTML link to a Google search for `rabbit food`.
 
 #### Writing a Command
-Voithos commands are classes that inherit from a base Command class. That base class ensures that the new command has the required attributes and methods and recognizes its keywords. To use this base class, it must be imported.
+Voithos commands are classes that inherit from a base Command class. That base class ensures that the new command has the required attributes and methods. To use this base class, it must be imported.
 ```
 from Voithis.commands.Command import Command
 ```
@@ -30,19 +33,27 @@ class Uppercase(Command):
 All commands should include a docstring explanation of what the command does. This is designed to let other developers know about the class, and can contain technical information. 
 
 ##### Attributes
-Each command must have at least two defined attributes.
+Each command must have at least three defined attributes.
 ```
-    recognized_keywords = ['uppercase']
+    name = 'uppercase'
+    utterances = [
+        'Make this sentence uppercase',
+        'Write this in uppercase, please',
+        'uppercase',
+        'convert to uppercase!'
+    ]
     help_description = 'Have Voithos repeat what you type, but in uppercase letters.'
 ```
-###### Recognized Keywords
-`recognized_keywords` is a list of strings of all keywords that will be recognized from user input. Usually this list will only contain 1 keyword, but more keywords can be added if appropriate. For example, the Hello command will recognize multiple keywords such as `hello, hi, greetings`. The important thing is not to use more keywords than are needed for a command, as this can lead to confusion about which command should be recognized. 
+###### Name
+`name` is a string name for this command. Each command must have a unique name. These names are show to the user, so they should be readable and accurately represent the command. 
+###### Utterances
+`utterances` is a list of strings of representing how an end user is expected to call the command. This example calls are used to train the NLP engine to recognize similar user inputs. The more utterances that are provided, the more likely it is that the NLP engine will be able to recognize the correct command. Utterances should include as much variety as possible to cover the various ways in which users are likely to call commands.
 ###### Help Description
 `help_description` is a string that will be shown to the user if they ask for a list of commands. It should be brief but descriptive, and focus on what exactly the command will do. If the command is complicated, it can include an example usage. Unlike the docstring for the class, this should not include technical information as it is meant to help users rather than developers.
 ###### User Input
 Whenever a command is called, the user input that was matched to the command is saved in `self.user_input`. This functionality is handled by the Command superclass, and should be used by the subclass to respond to the input.
 ###### Other
-For more complex commands, it is very likely that you will need more attributes than what is listed above. 
+For more complex commands, it is very likely that you will need more attributes than what is listed above. If you look at the command superclass, you will find that `user_input` is actually contained within a dictionary that is passed to the command every time the user submits a query. Adding more elements to this dictionary is possible by modifying `chat.js`. If new elements are added to the dictionary, a getter property should be added to the Command class, following the pattern of `Command.user_input`.  
 ##### Methods
 Each command must have at least one defined method.
 ```
@@ -65,7 +76,13 @@ class Uppercase(Command):
     """
     This command returns a user input in uppercase
     """
-    recognized_keywords = ['uppercase']
+    name = 'uppercase'
+    utterances = [
+        'Make this sentence uppercase',
+        'Write this in uppercase, please',
+        'uppercase',
+        'convert to uppercase!'
+    ]
     help_description = 'Have Voithos repeat what you type, but in uppercase letters.'
     
     def respond(self):
