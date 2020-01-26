@@ -13,4 +13,4 @@ In order to run a Voithos dev server, you must have access to the same libraries
   - It is recommended that you do this inside of a virtual environment to simplify dependencies and ensure incompatible libraries aren't installed.
 
 ### Running Voithos
-With Voithos installed, you can [run a development server](#https://github.com/aazuspan/Voithos/wiki/Running-a-Development-Server) to test changes made on your local system. 
+With Voithos installed, you can [run a development server](https://github.com/aazuspan/Voithos/wiki/Running-a-Development-Server) to test changes made on your local system. 
