@@ -11,6 +11,8 @@ In order to run a Voithos dev server, you must have access to the same libraries
 - `pipenv install`
   - This installs the correct version of all dependencies for Voithos
   - It is recommended that you do this inside of a virtual environment to simplify dependencies and ensure incompatible libraries aren't installed.
+- `python -m snips_nlu download en`
+  - This downloads a language pack that the Natural Language Processing library requires in order to recognize commands
 
 ### Running Voithos
 With Voithos installed, you can [run a development server](https://github.com/aazuspan/Voithos/wiki/Running-a-Development-Server) to test changes made on your local system. 
