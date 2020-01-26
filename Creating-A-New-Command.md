@@ -89,3 +89,6 @@ class Uppercase(Command):
         response = self.user_input.upper()
         return response
 ```
+
+#### Retraining the NLP Engine
+Whenever a new command is added or the utterances are modified for an existing command, the NLP Engine must be retrained to recognize that command. Instructions to come.
