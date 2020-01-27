@@ -1,6 +1,6 @@
 * [Home](https://github.com/aazuspan/Voithos/wiki/Home)
 * [Installation](https://github.com/aazuspan/Voithos/wiki/Installing-Voithos-for-Developers)
-* [Contributing](https://github.com/aazuspan/Voithos/wiki/Creating-A-New-Command)
+* [Contributing](https://github.com/aazuspan/Voithos/wiki/Contributing)
   * [Creating Commands](https://github.com/aazuspan/Voithos/wiki/Creating-A-New-Command)
   * [Retraining the NLP](https://github.com/aazuspan/Voithos/wiki/Retraining-the-NLP-Engine)
   * [Running a Dev Server](https://github.com/aazuspan/Voithos/wiki/Running-a-Development-Server)
