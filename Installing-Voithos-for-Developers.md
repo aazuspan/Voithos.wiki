@@ -16,5 +16,5 @@ In order to run a Voithos dev server, you must have access to the same libraries
   - This will train the Natural Language Processing library and build a local copy of the NLP engine, allowing Voithos to recognize commands
   - This step will be repeated any time that changes are made to commands (see [retraining](https://github.com/aazuspan/Voithos/wiki/Retraining-the-NLP-Engine))
 
-### Running Voithos
+### What's Next
 With Voithos installed, you can start creating new features and [contributing to Voithos!](https://github.com/aazuspan/Voithos/wiki/Contributing)
