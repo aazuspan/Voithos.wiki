@@ -17,4 +17,4 @@ In order to run a Voithos dev server, you must have access to the same libraries
   - This step will be repeated any time that changes are made to commands (see [retraining](https://github.com/aazuspan/Voithos/wiki/Retraining-the-NLP-Engine))
 
 ### Running Voithos
-With Voithos installed, you can [run a development server](https://github.com/aazuspan/Voithos/wiki/Running-a-Development-Server) to test changes made on your local system. 
+With Voithos installed, you can start creating new features and [contributing to Voithos!](https://github.com/aazuspan/Voithos/wiki/Contributing)
