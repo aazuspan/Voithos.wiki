@@ -1,3 +1,5 @@
+In order to make changes to your local Voithos installation and test that they work, you'll need to run a development server. 
+
 ### Launch the Django server
 - cd into the Voithos/voithos_django where manage.py is located
 - Run `python manage.py runserver`
