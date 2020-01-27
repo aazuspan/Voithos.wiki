@@ -6,5 +6,5 @@
     * [Retraining the NLP](https://github.com/aazuspan/Voithos/wiki/Retraining-the-NLP-Engine)
     * [Unit Testing](https://github.com/aazuspan/Voithos/wiki/Unit-Testing)
   * [Making a Pull Request](https://github.com/aazuspan/Voithos/wiki/Making-a-Pull-Request)
-  * [Issues](https://github.com/aazuspan/Voithos/wiki/Making-a-Pull-Request)
+  * [Issues](https://github.com/aazuspan/Voithos/wiki/Issues)
 * [File Structure](https://github.com/aazuspan/Voithos/wiki/File-Structure-and-Explanation)
