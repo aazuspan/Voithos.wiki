@@ -4,7 +4,6 @@
   * [Running a Dev Server](https://github.com/aazuspan/Voithos/wiki/Running-a-Development-Server)
   * [Creating Commands](https://github.com/aazuspan/Voithos/wiki/Creating-A-New-Command)
   * [Retraining the NLP](https://github.com/aazuspan/Voithos/wiki/Retraining-the-NLP-Engine)
-
-  * [Unit Testing]()
-  * [Making a Pull Request]()
+  * [Unit Testing](https://github.com/aazuspan/Voithos/wiki/Unit-Testing)
+  * [Making a Pull Request](Making-a-Pull-Request)
 * [File Structure](https://github.com/aazuspan/Voithos/wiki/File-Structure-and-Explanation)
