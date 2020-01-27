@@ -5,5 +5,5 @@ The Natural Language Processing (NLP) engine is responsible for recognizing whic
 - Close the dev server if it is running locally. 
 - cd into the voithos_django directory that contains `manage.py`
 - Run `python -m Voithos.utilities.train_commands`
-- This will take a few seconds to retrain the NLU and save a local copy of the engine. 
+  - This will take a few seconds to retrain the NLU and save a local copy of the engine. 
 - When you run the dev server again, any new commands should be recognized by Voithos
