@@ -91,4 +91,4 @@ class Uppercase(Command):
 ```
 
 ### Retraining the NLP Engine
-Whenever a new command is added or the utterances are modified for an existing command, the NLP Engine must be retrained to recognize that command. Instructions to come.
+Whenever a new command is added or the utterances are modified for an existing command, the NLP Engine must be retrained to recognize that command. If your new command is not being recognized, an untrained NLP engine is the most likely cause. Instructions for retraining the NLP are found [here](https://github.com/aazuspan/Voithos/wiki/Retraining-the-NLP-Engine).
