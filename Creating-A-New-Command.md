@@ -2,6 +2,30 @@
 Commands are the backbone of Voithos' functionality. When a user asks Voithos to do something, that input is parsed by a Natural Language Processing (NLP) engine to determine what command should respond. That command determines and returns the appropriate response, which Voithos then gives to the user. 
 Voithos was designed to be a platform that would allow developers to easily expand its capabilities by adding new commands. As such, the process of adding a new command is very simple.
 
+#### Example
+This is an example of a completed command called Uppercase:
+```
+from Voithis.commands.Command import Command
+
+class Uppercase(Command): 
+    """
+    This command returns a user input in uppercase
+    """
+    name = 'uppercase'
+    utterances = [
+        'Make this sentence uppercase',
+        'Write this in uppercase, please',
+        'uppercase',
+        'convert to uppercase!'
+    ]
+    help_description = 'Have Voithos repeat what you type, but in uppercase letters.'
+    
+    def respond(self):
+        response = self.user_input.upper()
+        return response
+```
+A description of each part of this command is given below. 
+
 ### How Do Commands Work?
 All commands must have four components:
 
@@ -66,29 +90,6 @@ Each command must have at least one defined method.
 
 ##### Other
 For more complex commands, it is highly recommended that functionality is split into multiple methods which can be called by `respond`.
-
-#### Example
-This is an example of a completed command called Uppercase:
-```
-from Voithis.commands.Command import Command
-
-class Uppercase(Command): 
-    """
-    This command returns a user input in uppercase
-    """
-    name = 'uppercase'
-    utterances = [
-        'Make this sentence uppercase',
-        'Write this in uppercase, please',
-        'uppercase',
-        'convert to uppercase!'
-    ]
-    help_description = 'Have Voithos repeat what you type, but in uppercase letters.'
-    
-    def respond(self):
-        response = self.user_input.upper()
-        return response
-```
 
 ### Retraining the NLP Engine
 Whenever a new command is added or the utterances are modified for an existing command, the NLP Engine must be retrained to recognize that command. If your new command is not being recognized, an untrained NLP engine is the most likely cause. Instructions for retraining the NLP are found [here](https://github.com/aazuspan/Voithos/wiki/Retraining-the-NLP-Engine).
