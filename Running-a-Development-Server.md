@@ -4,6 +4,7 @@ In order to make changes to your local Voithos installation and test that they w
 - cd into the Voithos/voithos_django where manage.py is located
 - Run `python manage.py runserver`
   - This will start a Django server to run Voithos
+- Use `ctrl + c` to close the server when you are done
 
 ### Access the Django server
 - The default address for a Django server is `127.0.0.1:8000`
