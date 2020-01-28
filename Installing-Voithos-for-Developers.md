@@ -12,9 +12,9 @@ In order to run a Voithos dev server, you must have access to the same libraries
 - `python -m snips_nlu download en`
   - This downloads a language pack that the Natural Language Processing library requires in order to recognize commands
 - cd into the voithos_django directory where `manage.py` is located
-- Run `python -m Voithos.utilities.train_commands`
-  - This will train the Natural Language Processing library and build a local copy of the NLP engine, allowing Voithos to recognize commands
-  - This step will be repeated any time that changes are made to commands (see [retraining](https://github.com/aazuspan/Voithos/wiki/Retraining-the-NLP-Engine))
+- Run `python -m scripts.train_NLU`
+  - This will train the Natural Language Understanding library and build a local copy of the NLU engine, allowing Voithos to recognize commands
+  - This step will be repeated any time that changes are made to commands (see [retraining](https://github.com/aazuspan/Voithos/wiki/Retraining-the-NLU-Engine))
 
 ### What's Next
 With Voithos installed, you can start creating new features and [contributing to Voithos!](https://github.com/aazuspan/Voithos/wiki/Contributing)
