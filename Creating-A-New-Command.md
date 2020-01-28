@@ -1,5 +1,5 @@
 ### What Are Commands?
-Commands are the backbone of Voithos' functionality. When a user asks Voithos to do something, that input is parsed by a Natural Language Processing (NLP) engine to determine what command should respond. That command determines and returns the appropriate response, which Voithos then gives to the user. 
+Commands are the backbone of Voithos' functionality. When a user asks Voithos to do something, that input is parsed by a Natural Language Understanding (NLU) engine to determine what command should respond. That command determines and returns the appropriate response, which Voithos then gives to the user. 
 Voithos was designed to be a platform that would allow developers to easily expand its capabilities by adding new commands. As such, the process of adding a new command is very simple.
 
 #### Example
@@ -34,9 +34,9 @@ All commands must have four components:
 - A description of what the command does so the user knows when to use it
 - A method that returns a response based on user input
 
-Each command needs a unique name that allows the NLP engine to identify it and call it, as well as to show the user a list of commands.
+Each command needs a unique name that allows the NLU engine to identify it and call it, as well as to show the user a list of commands.
 
-The list of utterances is used to train the NLP engine to recognize when a user wants a particular command.
+The list of utterances is used to train the NLU engine to recognize when a user wants a particular command.
 
 The description of a command tells the user what the command will do. If the user asks Voithos for a list of commands, or if the user looks in the Voithos documentation, they will see a list of commands and their descriptions.
 
@@ -71,7 +71,7 @@ Each command must have at least three defined attributes.
 ##### Name
 `name` is a string name for this command. Each command must have a unique name. These names are show to the user, so they should be readable and accurately represent the command. 
 ##### Utterances
-`utterances` is a list of strings of representing how an end user is expected to call the command. This example calls are used to train the NLP engine to recognize similar user inputs. The more utterances that are provided, the more likely it is that the NLP engine will be able to recognize the correct command. Utterances should include as much variety as possible to cover the various ways in which users are likely to call commands.
+`utterances` is a list of strings of representing how an end user is expected to call the command. This example calls are used to train the NLU engine to recognize similar user inputs. The more utterances that are provided, the more likely it is that the NLU engine will be able to recognize the correct command. Utterances should include as much variety as possible to cover the various ways in which users are likely to call commands.
 ##### Help Description
 `help_description` is a string that will be shown to the user if they ask for a list of commands. It should be brief but descriptive, and focus on what exactly the command will do. If the command is complicated, it can include an example usage. Unlike the docstring for the class, this should not include technical information as it is meant to help users rather than developers.
 ##### User Input
@@ -91,5 +91,5 @@ Each command must have at least one defined method.
 ##### Other
 For more complex commands, it is highly recommended that functionality is split into multiple methods which can be called by `respond`.
 
-### Retraining the NLP Engine
-Whenever a new command is added or the utterances are modified for an existing command, the NLP Engine must be retrained to recognize that command. If your new command is not being recognized, an untrained NLP engine is the most likely cause. Instructions for retraining the NLP are found [here](https://github.com/aazuspan/Voithos/wiki/Retraining-the-NLP-Engine).
+### Retraining the NLU Engine
+Whenever a new command is added or the utterances are modified for an existing command, the NLU Engine must be retrained to recognize that command. If your new command is not being recognized, an untrained NLU engine is the most likely cause. Instructions for retraining the NLU are found [here](https://github.com/aazuspan/Voithos/wiki/Retraining-the-NLU-Engine).
