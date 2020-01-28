@@ -9,7 +9,7 @@ Automated tests are run on all Voithos pull requests. To ensure that your PR wil
 
 ### Diagnosing Failed Tests
 - Find which test failed
-  - Each failed test will show up in the command line. For example: `FAIL: test_no_duplicate_names`
+  - Each failed test will show up in the command line. For example, `FAIL: test_no_duplicate_names (test_all_commands.AllCommandsTest)` means that a test method called `test_no_duplicate_names` failed. That method is a member of the class `AllCommandsTest`, which is found in the file `test_all_commands`.
 - Read the Traceback to determine what the cause of the failure was
 - If the failure is related to your code and the cause is apparent, refactor as necessary to pass the test
 - If the failure is related to your code and the cause is not apparent, take a look at the test class. Documentation in that class may make it obvious why your code failed the test.
